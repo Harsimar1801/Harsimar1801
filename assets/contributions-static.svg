@@ -1,28 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 204"
-     width="740" height="204" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 280"
+     width="776" height="280" role="img" aria-labelledby="title desc">
   <title id="title">Developer Journey · Harsimar1801</title>
   <desc id="desc">Public GitHub contributions from 2025-12-21 to 2026-12-22, Sunday to Saturday.
   Each square shows GitHub's activity level for one day. The portfolio character stands below the calendar.</desc>
   <style>
-    text { font: 13px system-ui, sans-serif; fill: #52646d; }
-    .l0 { fill: #e1e9f1; } .l1 { fill: #94b7d6; } .l2 { fill: #598bb9; }
-    .l3 { fill: #315985; } .l4 { fill: #152734; }
-    .platform { fill: #526e88; }
+    text { font: 14px system-ui, sans-serif; fill: #c0cbd2; }
+    .caption { font-size: 16px; font-weight: 600; fill: #f4ebd6; }
+    @media (max-width: 560px) {
+      .months text { font-size: 21px; }
+      .months text:nth-child(even) { display: none; }
+      .caption { font-size: 25px; }
+      .legend text { font-size: 21px; }
+    }
+    .l0 { fill: #1b3044; } .l1 { fill: #315985; } .l2 { fill: #478aca; }
+    .l3 { fill: #7198dc; } .l4 { fill: #a6d5f5; }
     .walker { transform: translateX(173px); }
     .direction { transform: translateY(-68px); }
     image { image-rendering: pixelated; }
-    @media (prefers-color-scheme: dark) {
-      text { fill: #b2c2bf; }
-      .l0 { fill: #152734; } .l1 { fill: #295078; } .l2 { fill: #4078ab; }
-      .l3 { fill: #7198dc; } .l4 { fill: #a6d5f5; }
-      .platform { fill: #34506c; }
-    }
   </style>
   <defs>
     <rect id="day" width="12" height="12" rx="1"/>
     <clipPath id="frame"><rect width="24" height="34"/></clipPath>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#0b1422"/><stop offset="1" stop-color="#243e58"/>
+    </linearGradient>
+    <pattern id="ridge" width="182" height="46" patternUnits="userSpaceOnUse" y="152">
+      <path fill="#1a3046" d="M0 40V26h12v-6h10v-4h9v-4h14V7h16v6h10v5h14v4h18v6h16v-5h17v-6h15v-5h15v7h8v7h8v20H0Z"/>
+      <path fill="#7795aa" d="M6 8h2v2H6zM105 13h2v2h-2zM142 3h2v2h-2z"/>
+    </pattern>
+    <pattern id="grove" width="118" height="29" patternUnits="userSpaceOnUse" y="169">
+      <path fill="#102234" d="M0 16h8v-6h6V6h7V3h6v5h7v6h5v6h9v-5h6V9h10v3h6v4h9v4h9v-4h6v-6h8V7h7v4h4v5h5v13H0Z"/>
+    </pattern>
+    <pattern id="stone" width="80" height="19" patternUnits="userSpaceOnUse" y="198">
+      <path fill="#091522" d="M0 0h80v19H0z"/>
+      <path fill="#334759" d="M0 0h34v9H0zM36 0h42v9H36zM0 11h14v7H0zM16 11h32v7H16zM50 11h30v7H50z"/>
+      <path fill="#526b80" d="M0 4h30v3H0zM36 4h41v3H36zM18 11h16v2H18zM58 11h20v2H58z"/>
+      <path fill="#72958a" d="M0 0h34v3H0zM36 0h42v3H36z"/>
+      <path fill="#91c2bf" d="M4 0h12v2H4zM54 0h22v2H54z"/>
+    </pattern>
+    <g id="lamp">
+      <path fill="#091522" d="M15 12h3v28h-3zM10 7h13v15H10z"/>
+      <path fill="#93807a" d="M16 15h1v22h-1z"/>
+      <path fill="#55506a" d="M11 39h11v3H11zM9 6h15v3H9z"/>
+      <path fill="#b47c4f" d="M12 8h9v11h-9z"/>
+      <path fill="#efbe74" d="M13 9h7v9h-7zM16 1h2v3h-2z"/>
+      <path fill="#ffe4a7" d="M14 10h3v6h-3z"/>
+      <path fill="#7d7485" d="M12 3h9v3h-9zM10 21h13v2H10z"/>
+    </g>
+    <g id="grass">
+      <path fill="#54776b" d="M2 6h2v8H2zM8 2h2v12H8zM14 4h2v10h-2z"/>
+      <path fill="#879067" d="M4 8h2v6H4zM10 8h2v6h-2zM16 6h2v8h-2z"/>
+    </g>
   </defs>
-  <text x="14" y="15">Jan</text><text x="84" y="15">Feb</text><text x="140" y="15">Mar</text><text x="196" y="15">Apr</text><text x="252" y="15">May</text><text x="322" y="15">Jun</text><text x="378" y="15">Jul</text><text x="434" y="15">Aug</text><text x="504" y="15">Sep</text><text x="560" y="15">Oct</text><text x="630" y="15">Nov</text><text x="686" y="15">Dec</text>
+  <path fill="#0b1422" stroke="#42576c" stroke-width="2"
+    d="M9 1H767v4h4v4h4v262h-4v4h-4v4H9v-4H5v-4H1V9h4V5h4Z"/>
+  <text class="caption" x="18" y="32">GitHub contributions</text>
+  <g class="legend" transform="translate(758 20)">
+    <text x="-150" y="11" text-anchor="end">Less</text>
+    <use href="#day" x="-139" class="l0"/><use href="#day" x="-123" class="l1"/>
+    <use href="#day" x="-107" class="l2"/><use href="#day" x="-91" class="l3"/>
+    <use href="#day" x="-75" class="l4"/>
+    <text x="0" y="11" text-anchor="end">More</text>
+  </g>
+  <g transform="translate(18 46)">
+  <g class="months"><text x="14" y="15">Jan</text><text x="84" y="15">Feb</text><text x="140" y="15">Mar</text><text x="196" y="15">Apr</text><text x="252" y="15">May</text><text x="322" y="15">Jun</text><text x="378" y="15">Jul</text><text x="434" y="15">Aug</text><text x="504" y="15">Sep</text><text x="560" y="15">Oct</text><text x="630" y="15">Nov</text><text x="686" y="15">Dec</text></g>
   <use href="#day" x="0" y="24" class="l0"/>
 <use href="#day" x="0" y="38" class="l0"/>
 <use href="#day" x="0" y="52" class="l0"/>
@@ -390,13 +431,19 @@
 <use href="#day" x="728" y="24" class="l0"/>
 <use href="#day" x="728" y="38" class="l0"/>
 <use href="#day" x="728" y="52" class="l2"/>
-  <path class="platform" d="M0 198h740v3H0z"/>
-  <path class="platform" opacity=".36" d="M0 201h740v3H0z"/>
+  <g shape-rendering="crispEdges">
+    <rect y="135" width="740" height="63" fill="url(#dusk)"/>
+    <rect y="152" width="740" height="46" fill="url(#ridge)"/>
+    <rect y="169" width="740" height="29" fill="url(#grove)"/>
+    <rect y="198" width="740" height="19" fill="url(#stone)"/>
+    <use href="#lamp" x="34" y="156"/><use href="#lamp" x="673" y="156"/><use href="#grass" x="5" y="184"/><use href="#grass" x="20" y="184"/><use href="#grass" x="69" y="184"/><use href="#grass" x="106" y="184"/><use href="#grass" x="364" y="184"/><use href="#grass" x="382" y="184"/><use href="#grass" x="600" y="184"/><use href="#grass" x="648" y="184"/><use href="#grass" x="703" y="184"/><use href="#grass" x="720" y="184"/>
+  </g>
   <g class="walker">
     <g transform="translate(0 134) scale(2)" clip-path="url(#frame)">
       <g class="direction">
         <image class="pose" width="144" height="136" href="data:image/png;base64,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"/>
       </g>
     </g>
+  </g>
   </g>
 </svg>
