@@ -407,7 +407,7 @@
 <use href="#day" x="714" y="108" class="l0"/>
 <use href="#day" x="728" y="24" class="l0"/>
 <use href="#day" x="728" y="38" class="l0"/>
-<use href="#day" x="728" y="52" class="l1"/>
+<use href="#day" x="728" y="52" class="l2"/>
   <path class="platform" d="M0 198h740v3H0z"/>
   <path class="platform" opacity=".36" d="M0 201h740v3H0z"/>
   <g class="walker">
