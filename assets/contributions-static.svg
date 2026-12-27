@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 280"
      width="776" height="280" role="img" aria-labelledby="title desc">
   <title id="title">Developer Journey · Harsimar1801</title>
-  <desc id="desc">Public GitHub contributions from 2025-12-21 to 2026-12-26, Sunday to Saturday.
+  <desc id="desc">Public GitHub contributions from 2025-12-28 to 2026-12-27, Sunday to Saturday.
   Each square shows GitHub's activity level for one day. The portfolio character stands below the calendar.</desc>
   <style>
     text { font: 14px system-ui, sans-serif; fill: #c0cbd2; }
@@ -63,7 +63,7 @@
     <text x="0" y="11" text-anchor="end">More</text>
   </g>
   <g transform="translate(18 46)">
-  <g class="months"><text x="14" y="15">Jan</text><text x="84" y="15">Feb</text><text x="140" y="15">Mar</text><text x="196" y="15">Apr</text><text x="252" y="15">May</text><text x="322" y="15">Jun</text><text x="378" y="15">Jul</text><text x="434" y="15">Aug</text><text x="504" y="15">Sep</text><text x="560" y="15">Oct</text><text x="630" y="15">Nov</text><text x="686" y="15">Dec</text></g>
+  <g class="months"><text x="0" y="15">Jan</text><text x="70" y="15">Feb</text><text x="126" y="15">Mar</text><text x="182" y="15">Apr</text><text x="238" y="15">May</text><text x="308" y="15">Jun</text><text x="364" y="15">Jul</text><text x="420" y="15">Aug</text><text x="490" y="15">Sep</text><text x="546" y="15">Oct</text><text x="616" y="15">Nov</text><text x="672" y="15">Dec</text></g>
   <use href="#day" x="0" y="24" class="l0"/>
 <use href="#day" x="0" y="38" class="l0"/>
 <use href="#day" x="0" y="52" class="l0"/>
@@ -105,17 +105,17 @@
 <use href="#day" x="70" y="66" class="l0"/>
 <use href="#day" x="70" y="80" class="l0"/>
 <use href="#day" x="70" y="94" class="l0"/>
-<use href="#day" x="70" y="108" class="l0"/>
-<use href="#day" x="84" y="24" class="l0"/>
-<use href="#day" x="84" y="38" class="l0"/>
-<use href="#day" x="84" y="52" class="l0"/>
+<use href="#day" x="70" y="108" class="l4"/>
+<use href="#day" x="84" y="24" class="l4"/>
+<use href="#day" x="84" y="38" class="l4"/>
+<use href="#day" x="84" y="52" class="l4"/>
 <use href="#day" x="84" y="66" class="l0"/>
 <use href="#day" x="84" y="80" class="l0"/>
 <use href="#day" x="84" y="94" class="l0"/>
-<use href="#day" x="84" y="108" class="l4"/>
-<use href="#day" x="98" y="24" class="l4"/>
-<use href="#day" x="98" y="38" class="l4"/>
-<use href="#day" x="98" y="52" class="l4"/>
+<use href="#day" x="84" y="108" class="l0"/>
+<use href="#day" x="98" y="24" class="l0"/>
+<use href="#day" x="98" y="38" class="l0"/>
+<use href="#day" x="98" y="52" class="l0"/>
 <use href="#day" x="98" y="66" class="l0"/>
 <use href="#day" x="98" y="80" class="l0"/>
 <use href="#day" x="98" y="94" class="l0"/>
@@ -157,14 +157,14 @@
 <use href="#day" x="168" y="108" class="l0"/>
 <use href="#day" x="182" y="24" class="l0"/>
 <use href="#day" x="182" y="38" class="l0"/>
-<use href="#day" x="182" y="52" class="l0"/>
+<use href="#day" x="182" y="52" class="l3"/>
 <use href="#day" x="182" y="66" class="l0"/>
 <use href="#day" x="182" y="80" class="l0"/>
 <use href="#day" x="182" y="94" class="l0"/>
 <use href="#day" x="182" y="108" class="l0"/>
 <use href="#day" x="196" y="24" class="l0"/>
 <use href="#day" x="196" y="38" class="l0"/>
-<use href="#day" x="196" y="52" class="l3"/>
+<use href="#day" x="196" y="52" class="l0"/>
 <use href="#day" x="196" y="66" class="l0"/>
 <use href="#day" x="196" y="80" class="l0"/>
 <use href="#day" x="196" y="94" class="l0"/>
@@ -354,16 +354,16 @@
 <use href="#day" x="574" y="24" class="l0"/>
 <use href="#day" x="574" y="38" class="l0"/>
 <use href="#day" x="574" y="52" class="l0"/>
-<use href="#day" x="574" y="66" class="l0"/>
-<use href="#day" x="574" y="80" class="l0"/>
-<use href="#day" x="574" y="94" class="l0"/>
+<use href="#day" x="574" y="66" class="l1"/>
+<use href="#day" x="574" y="80" class="l2"/>
+<use href="#day" x="574" y="94" class="l2"/>
 <use href="#day" x="574" y="108" class="l0"/>
 <use href="#day" x="588" y="24" class="l0"/>
 <use href="#day" x="588" y="38" class="l0"/>
 <use href="#day" x="588" y="52" class="l0"/>
-<use href="#day" x="588" y="66" class="l1"/>
-<use href="#day" x="588" y="80" class="l2"/>
-<use href="#day" x="588" y="94" class="l2"/>
+<use href="#day" x="588" y="66" class="l0"/>
+<use href="#day" x="588" y="80" class="l0"/>
+<use href="#day" x="588" y="94" class="l0"/>
 <use href="#day" x="588" y="108" class="l0"/>
 <use href="#day" x="602" y="24" class="l0"/>
 <use href="#day" x="602" y="38" class="l0"/>
@@ -371,14 +371,14 @@
 <use href="#day" x="602" y="66" class="l0"/>
 <use href="#day" x="602" y="80" class="l0"/>
 <use href="#day" x="602" y="94" class="l0"/>
-<use href="#day" x="602" y="108" class="l0"/>
+<use href="#day" x="602" y="108" class="l4"/>
 <use href="#day" x="616" y="24" class="l0"/>
 <use href="#day" x="616" y="38" class="l0"/>
 <use href="#day" x="616" y="52" class="l0"/>
 <use href="#day" x="616" y="66" class="l0"/>
 <use href="#day" x="616" y="80" class="l0"/>
 <use href="#day" x="616" y="94" class="l0"/>
-<use href="#day" x="616" y="108" class="l4"/>
+<use href="#day" x="616" y="108" class="l0"/>
 <use href="#day" x="630" y="24" class="l0"/>
 <use href="#day" x="630" y="38" class="l0"/>
 <use href="#day" x="630" y="52" class="l0"/>
@@ -401,40 +401,34 @@
 <use href="#day" x="658" y="94" class="l0"/>
 <use href="#day" x="658" y="108" class="l0"/>
 <use href="#day" x="672" y="24" class="l0"/>
-<use href="#day" x="672" y="38" class="l0"/>
+<use href="#day" x="672" y="38" class="l2"/>
 <use href="#day" x="672" y="52" class="l0"/>
-<use href="#day" x="672" y="66" class="l0"/>
-<use href="#day" x="672" y="80" class="l0"/>
-<use href="#day" x="672" y="94" class="l0"/>
-<use href="#day" x="672" y="108" class="l0"/>
+<use href="#day" x="672" y="66" class="l1"/>
+<use href="#day" x="672" y="80" class="l1"/>
+<use href="#day" x="672" y="94" class="l1"/>
+<use href="#day" x="672" y="108" class="l1"/>
 <use href="#day" x="686" y="24" class="l0"/>
-<use href="#day" x="686" y="38" class="l2"/>
+<use href="#day" x="686" y="38" class="l0"/>
 <use href="#day" x="686" y="52" class="l0"/>
-<use href="#day" x="686" y="66" class="l1"/>
+<use href="#day" x="686" y="66" class="l0"/>
 <use href="#day" x="686" y="80" class="l1"/>
 <use href="#day" x="686" y="94" class="l1"/>
-<use href="#day" x="686" y="108" class="l1"/>
+<use href="#day" x="686" y="108" class="l0"/>
 <use href="#day" x="700" y="24" class="l0"/>
-<use href="#day" x="700" y="38" class="l0"/>
-<use href="#day" x="700" y="52" class="l0"/>
-<use href="#day" x="700" y="66" class="l0"/>
+<use href="#day" x="700" y="38" class="l1"/>
+<use href="#day" x="700" y="52" class="l1"/>
+<use href="#day" x="700" y="66" class="l1"/>
 <use href="#day" x="700" y="80" class="l1"/>
-<use href="#day" x="700" y="94" class="l1"/>
+<use href="#day" x="700" y="94" class="l0"/>
 <use href="#day" x="700" y="108" class="l0"/>
 <use href="#day" x="714" y="24" class="l0"/>
-<use href="#day" x="714" y="38" class="l1"/>
-<use href="#day" x="714" y="52" class="l1"/>
-<use href="#day" x="714" y="66" class="l1"/>
-<use href="#day" x="714" y="80" class="l1"/>
+<use href="#day" x="714" y="38" class="l0"/>
+<use href="#day" x="714" y="52" class="l2"/>
+<use href="#day" x="714" y="66" class="l0"/>
+<use href="#day" x="714" y="80" class="l0"/>
 <use href="#day" x="714" y="94" class="l0"/>
 <use href="#day" x="714" y="108" class="l0"/>
 <use href="#day" x="728" y="24" class="l0"/>
-<use href="#day" x="728" y="38" class="l0"/>
-<use href="#day" x="728" y="52" class="l2"/>
-<use href="#day" x="728" y="66" class="l0"/>
-<use href="#day" x="728" y="80" class="l0"/>
-<use href="#day" x="728" y="94" class="l0"/>
-<use href="#day" x="728" y="108" class="l0"/>
   <g shape-rendering="crispEdges">
     <rect y="135" width="740" height="63" fill="url(#dusk)"/>
     <rect y="152" width="740" height="46" fill="url(#ridge)"/>
